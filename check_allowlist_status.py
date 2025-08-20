@@ -20,9 +20,6 @@ BATCH_SIZE = 20  # Batch size for RPC calls
 BATCH_DELAY = 3  # Delay between batches in seconds
 GAS = "0x186a0"  # Example gas limit, adjust if needed
 
-# Function selector for getAllowListStatus(address)
-FUNC_SELECTOR = Web3.keccak(text='getAllowListStatus(address)')[:4].hex()
-
 # Current RPC URL
 current_rpc_url = None
 
